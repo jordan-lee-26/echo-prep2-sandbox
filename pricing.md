@@ -1,5 +1,5 @@
 # Pricing
 
 - Free: $0
-- Team: $8 per user
+- Team: $10 per user
 - Enterprise: contact us
