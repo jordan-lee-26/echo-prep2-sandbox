@@ -1,6 +1,6 @@
 # echo-prep2-sandbox
 
-Marketing site for Studio Lark.
+Marketing site, built with Eleventy.
 
 ## Local setup
 
