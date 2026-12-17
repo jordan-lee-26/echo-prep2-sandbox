@@ -1,6 +1,6 @@
 # echo-prep2-sandbox
 
-Marketing site for the studio.
+Marketing site for Studio Lark.
 
 ## Local setup
 
