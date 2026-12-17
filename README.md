@@ -1,2 +1,7 @@
 # echo-prep2-sandbox
-Marketing site
+
+Marketing site for the studio.
+
+## Local setup
+
+Run `npm install` then `npm start`.
